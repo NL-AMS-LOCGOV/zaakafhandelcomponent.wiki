@@ -8,6 +8,6 @@ Het zaakafhandelcomponent (ZAC) is een applicatie die het, in een op Common Grou
 | --------------- | ----------- |
 | Zaken raadplegen | Ja |
 | Zaken bewerken | Ja |
-| Werkvoorraad beheren | Ja
-Contacten aanmaken | Nee |
+| Werkvoorraad beheren | Ja |
+| Contacten aanmaken | Nee |
 
