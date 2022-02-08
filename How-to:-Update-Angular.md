@@ -24,5 +24,5 @@ Na elke update van een package moet je je wijzigingen committen, updates kunnen 
 Typescript wordt geupdate door angular, update deze **niet**! Het kan namelijk voorkomen dat de nieuwste typescript nog niet gebruikt wordt door Angular.
 
 # Build
-Draai, nadat je alles geupdate en gepushed hebt, een `maven clean package`. Eventuele fouten kunnen dan boven water komen.
+Draai, nadat je alles geupdate hebt, een `maven clean package`. Eventuele fouten kunnen dan boven water komen.
 
