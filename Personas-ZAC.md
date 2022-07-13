@@ -30,7 +30,19 @@ _Taken_
 ***
 
 
-# **functioneel beheerder**
+# **Functioneel beheerder**
+
+_Doelen_
+
+
+
+_Taken_
+
+
+
+***
+
+# **Recordmanager**
 
 _Doelen_
 
