@@ -16,7 +16,7 @@ _Taken_
 
 ***
 
-# **Werkverdeler**
+# **Werkverdeler, vanuit Gemma: Zaakcoördinator**
 
 _Doelen_
 
